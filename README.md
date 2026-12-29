@@ -4,6 +4,8 @@ Drop in one product photo and get four finished ads, for Instagram, TikTok, Face
 
 ![Four posters made from one photo of a running shoe](docs/posters.jpg)
 
+[Watch the 31-second video](docs/ad-maker-video.mp4) (the voice is AI-generated).
+
 ## How it works
 
 1. `qwen3.5:2b` looks at the photo and describes the product.
