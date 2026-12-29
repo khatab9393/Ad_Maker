@@ -1,0 +1,10 @@
+ollama
+torch
+diffusers>=0.33
+transformers
+accelerate
+safetensors
+ftfy
+pillow
+numpy
+opencv-python-headless
